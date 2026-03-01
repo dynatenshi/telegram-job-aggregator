@@ -4,3 +4,4 @@ user.session
 redisdata/
 users.acl
 .idea/
+__pycache__/

@@ -1,4 +1,4 @@
-# HR tgbot
+# telegram-job-aggregator
 
 # Технологии
 - Python 3.14.3
